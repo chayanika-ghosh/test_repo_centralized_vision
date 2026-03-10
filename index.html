@@ -3,24 +3,88 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="googlebot" content="noindex">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
     <title>Centralized Vision</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/fancybox.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 
 <body>
-    <header class="main-head">
 
+ <!-- header -->
+<header class="main-head">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-wrap">
+                <div class="row">
+                   
+                    <div class="col-md-12">
+                        <div class="header-top-rgt">
+                             <a href="https://centralizedvision.lightspeedvt.com/" target="_blank" class="pg-btn">Partner Log In <i class="fa-solid fa-user"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
         <div class="container">
             <nav class="navbar navbar-expand-lg">
-                <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="Centralized Vision"></a>
+                <a class="navbar-brand" href="index.html"><img src="assets/images/logo/logo.png"
+                        alt="Centralized Vision"></a>
                 <button class="navbar-toggler navbar-toggler-main" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
                     aria-expanded="false" aria-label="Toggle navigation">
+                    <!-- <span class="navbar-toggler-icon"></span> -->
                     <span class="stick"></span>
                 </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <button class="navbar-toggler navbar-toggler-main" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+
+                        <span class="stick"></span>
+                    </button>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="menu-item-has-children">
+                            <a href="#url">About</a>
+                            <ul class="sub-menu">
+                                <li><a href="leadership-teams.html">Leadership Team</a></li>
+                                <li><a href="training-certification.html">Training and Certification</a></li>
+                                <li><a href="history.html">History</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-item-has-children">
+                            <a href="services.html">Services</a>
+                            <ul class="sub-menu">
+                                <li><a href="virtual-guard.html">Virtual Guard</a></li>
+                                <li><a href="virtual-greeter.html">Virtual Greeting | Concierge</a></li>
+                                <li><a href="virtual-enginner.html">Virtual Engineer</a></li>
+                                <li><a href="card-access-with-database-management.html">Card Access with Database Management</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="smart-partner.html">Smart Partner</a></li>
+                        <li class="menu-item-has-children">
+                            <a href="#url">Industries Served</a>
+                            <ul class="sub-menu">
+                                <li><a href="auto-dealerships.html">Auto Dealerships</a></li>
+                                <li><a href="cannabis.html">Cannabis</a></li>
+                                <li><a href="construction.html">Construction</a></li>
+                                <li><a href="education-k-12.html">Education K-12</a></li>
+                                <li><a href="healthcare.html">Healthcare</a></li>
+                                <li><a href="industrial.html">Industrial</a></li>
+                                <li><a href="residential.html">Residential</a></li>
+                                <li><a href="retail.html">Retail</a></li>
+                                <li><a href="commercial-office.html">Commercial Office</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
             </nav>
         </div>
         <button class="navbar-toggler" id="navoverlay" type="button" data-bs-toggle="collapse"
@@ -28,216 +92,65 @@
             aria-label="Toggle navigation"></button>
     </header>
 
+    <!-- banner -->
 
-    <section class="banner-sec inner-banner">
+
+    <section class="banner-sec">
         <div class="container">
-            <div class="banner-cont">
-                <h1>Pricing Matrix</h1>
+            <div class="banner-content-wrap">
+                <h1>Keeping an Eye on What Matters Most</h1>
+                <p>From our National Command Center, Centralized Vision provides live, remote monitoring services
+                        that leverage our customers' existing or newly installed technology to take a proactive approach
+                        to your safety and security.</p>
+            </div>
+            <div class="banner-button-part">
+                <a href="https://vt.lightspeedvt.com/share/view.cfm?cmpid=3541&token=74B5B065" target="_blank" class="pg-btn">Interactive Tutorial</a>
+                <a href="https://online.flippingbook.com/view/294463/" target="_blank" class="pg-btn">The Future of Safety & Security</a>
+                <a href="https://vt.lightspeedvt.com/share/view.cfm?aOverride=1&cmpid=3493&token=D9B98845" target="_blank" class="pg-btn">Why Centralized Vision?</a>
             </div>
         </div>
+        <video class="banner-video" controls="none" autoplay muted loop playsinline>
+            <source type="video/mp4" src="assets/images/video/pg-video.mp4">
+        </video>
     </section>
 
-
-    <section class="form-sec">
+    <!-- services -->
+    <section class="services pg-spacing">
         <div class="container">
-            <div class="cmn-hd">
-                <h2>Virtual Guard</h2>
+            <div class="section-heading">
+                <h2>Virtual Services</h2>
             </div>
-            <div class="form-wrap">
-                <div class="row form-row">
-                    <div class="col-lg-4 form-col">
-                        <div class="form-col-box">
-                            <label>Virtual Guard-Live Security Monitoring?</label>
-                            <div class="cmn-select">
-                                <select id="lgdisp-boolean">
-                                    <option value="1">Yes</option>
-                                    <option value="0" selected>No</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="form-col-box">
-                            <label>Type of System to be monitored choices?</label>
-                            <div class="cmn-select">
-                                <select id="system-type">
-                                    <option value="1" selected>CCTV Networked System</option>
-                                    <option value="0">MSU (Mobile Surveillance Unit)</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="form-col-box">
-                            <label>Number of Cameras to be Monitored?</label>
-                            <input type="number" id="number-of-cameras-new" placeholder="0">
-                            <span class="notice-text">(If over 100 cameras, please <a
-                                    href="https://centralizedvision.com/contact-us/" target="_blank">call for
-                                    pricing)</a></span>
-                        </div>
-                        <div class="form-col-box">
-                            <label>Number of Camera’s you would like on A.I?</label>
-                            <div class="two-col">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <input type="number" id="number-of-ai-cameras" placeholder="0">
-                                    </div>
-                                    <div class="col-md-6">
-                                        <a href="pdf/AI-RTSP-SMTP-Variables-B.pdf" target="_blank" class="cmn-btn">Click
-                                            here for specs</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <span class="notice-text">In instances when the legacy system doesn't have A.I. or offers
-                                basic non-analytic alerting, CV may add a cloud based A.I. solution to boost alerting
-                                performance.</span>
-                            <span class="notice-text">(If more than 100 camera’s please contact supervisor for
-                                pricing.)</span>
-                        </div>
-                        <div class="form-col-box">
-                            <label>Holiday Monitoring – Choose # of days</label>
-                            <input type="number" id="number-of-holidays" placeholder="0">
-                            <span class="notice-text">Holiday Monitoring is for customers that don’t have 24-hour
-                                coverage on the day a holiday lands. The price being charged is
-                                to ensure that the customer (regardless of the number of hours
-                                per day they are currently paying for) has coverage for the entire
-                                24 hours.</span>
+            <div class="row justify-content-center gy-3">
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="services-card">
+                        <img src="assets/images/VirtualService-A.jpg" title="services-image" alt="services-image" />
+                        <div class="services-card-content">
+                            <h4>Virtual Guard</h4>
+                            <p>Stop incidents before they occur. By leveraging your technology, we help you take a
+                                proactive approach to safety and security.</p>
+                            <a href="virtual-guard.html" class="pg-btn">Learn More</a>
                         </div>
                     </div>
-                    <div class="col-lg-4 form-col">
-                        <div class="form-col-center">
-                            <div class="form-col-center-inner">
-                                <h3>Please Enter Number of Hours
-                                    of Monitoring for each day:</h3>
-
-                                <div class="col-for-form">
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Monday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="mon-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Tuesday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="tue-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Wednesday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="wed-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Thursday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="thu-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Friday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="fri-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Saturday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="sat-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Sunday</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <input type="number" class="input-day" id="sun-new" placeholder="0"
-                                                    min="0">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-for-form-inner total-col">
-                                        <div class="row col-for-form-row">
-                                            <div class="col-md-6">
-                                                <label>Total</label>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <div id="days-result-new" class="total-vl-div">0.0</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                            </div>
-                            <div class="form-col-center-inner">
-                                <h3>With CV´s Cloud Based A.I. Solution you get:</h3>
-                                <ul class="list-items">
-                                    <li><span>Accurate Alerts</span>Get accurate human or vehicle events by reducing
-                                        false
-                                        alerts from common outdoor sources like foliage, weather, and animals by 95%
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="form-col-center-inner">
-                                <h3>Holidays Available:</h3>
-                                <ul class="list-item-count">
-                                    <li>Memorial Day</li>
-                                    <li>Black Friday</li>
-                                    <li>Independence Day</li>
-                                    <li>Christmas Eve</li>
-                                    <li>Labor Day</li>
-                                    <li>Christmas Day</li>
-                                    <li>Veterans Day</li>
-                                    <li>New Years Eve</li>
-                                    <li>Thanksgiving Day</li>
-                                    <li>New Year Day</li>
-                                </ul>
-                            </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="services-card">
+                        <img src="assets/images/VirtualService-B.jpg" title="services-image" alt="services-image" />
+                        <div class="services-card-content">
+                            <h4>Virtual Greeter/Concierge</h4>
+                            <p>Eliminate the abuse of 4-digit codes and take back control of your access. Virtual
+                                Greeter ensures that visitors and vendors are properly vetted before being given access
+                                to your property or facility.</p>
+                            <a href="virtual-greeter.html" class="pg-btn">Learn More</a>
                         </div>
                     </div>
-                    <div class="col-lg-4 form-col">
-                        <div class="form-col-center">
-                            <div class="form-col-center-inner">
-                                <h3>Virtual Guard Base Offering includes:</h3>
-                                <ul class="list-items">
-                                    <li>2, LIVE 10-minute visual inspections (20 min) performed randomly or scheduled,
-                                        each hr. during monitoring hours.</li>
-                                    <li>Unlimited LIVE Camera alert visual verification, during monitoring hours.</li>
-                                    <li>Video footage review and investigation service, offered in conjunction with
-                                        monitoring hours only.</li>
-                                    <li>If audio capabilities are, available, there is no additional charge for CV to
-                                        access and utilize. <br>(This is for both integrated and non-integrated systems)
-                                    </li>
-                                </ul>
-                            </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="services-card">
+                        <img src="assets/images/VirtualService-C.jpg" title="services-image" alt="services-image" />
+                        <div class="services-card-content">
+                            <h4>Virtual Engineer</h4>
+                            <p>Ensure networks and SMART systems alerts are monitored and reacted to in real-time.</p>
+                            <a href="virtual-enginner.html" class="pg-btn">Learn More</a>
                         </div>
                     </div>
                 </div>
@@ -245,647 +158,288 @@
         </div>
     </section>
 
-
-    <!-- EVERYTHING BELOW WILL HIDE WHEN MSU IS SELECTED -->
-    <div id="non-msu-sections">
-
-        <!-- Access Control -->
-        <section class="form-sec pt-0">
-            <div class="container">
-                <div class="cmn-hd">
-                    <h2>Access Control Monitoring and Management vs Virtual Guard Access Control</h2>
-                </div>
-                <div class="form-wrap">
-                    <div class="row form-row justify-content-between">
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Access Control Monitoring?</label>
-                                <div class="cmn-select">
-                                    <select id="accessControlMonitor">
-                                        <option value="1">Yes</option>
-                                        <option value="0" selected>No</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>How many points to be monitored?</label>
-                                <input type="number" placeholder="0" id="accessControlPoints">
-                            </div>
-                            <div class="form-col-box">
-                                <label>Access Control Database Management? <sup class="question-icon"><i
-                                            class="fa-solid fa-circle-question"></i></sup></label>
-                                <div class="cmn-select">
-                                    <select id="accessControlDbManage">
-                                        <option value="1">Yes</option>
-                                        <option value="0" selected>No</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Virtual Greeter -->
-        <section class="form-sec pt-0">
-            <div class="container">
-                <div class="cmn-hd">
-                    <h2>Virtual Greeter/Concierge</h2>
-                </div>
-                <div class="form-wrap">
-                    <div class="row form-row justify-content-between">
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Virtual Greeter/Concierge?</label>
-                                <span class="notice-text pb-3">Note: Pricing is based on 24hr coverage. No customized
-                                    hours
-                                    allowed.</span>
-                                <div class="cmn-select">
-                                    <select id="virtualGreeter">
-                                        <option value="1">Yes</option>
-                                        <option value="0" selected>No</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>If Yes, will we act as the primary or secondary contact? <sup
-                                        class="question-icon"><i class="fa-solid fa-circle-question"></i></sup></label>
-                                <div class="cmn-select">
-                                    <select id="virtualGreeterType">
-                                        <option value="primary">Primary</option>
-                                        <option value="Secondary" selected>Secondary</option>
-                                    </select>
-                                </div>
-                            </div>
-                            <div class="form-col-box">
-                                <label>Number of Residences Included:</label>
-                                <input type="number" placeholder="0" id="virtualGreeterNumResidences">
-                                <span class="notice-text">(If over 500 residences, please <a
-                                        href="https://centralizedvision.com/contact-us/" target="_blank">call for
-                                        pricing)</a></span>
-                                <span class="notice-text">Please Note: Virtual Greeter pricing is based on 24 hrs per
-                                    day.
-                                    If service needed is for less than 24hrs per day, please call for pricing.</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Virtual Engineer -->
-        <section class="form-sec pt-0">
-            <div class="container">
-                <div class="cmn-hd">
-                    <h2>Virtual Engineer</h2>
-                </div>
-                <div class="form-wrap">
-                    <div class="row form-row justify-content-between">
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Virtual Engineer?</label>
-                                <div class="cmn-select">
-                                    <select id="virtualEng">
-                                        <option value="1">Yes</option>
-                                        <option value="0" selected>No</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Number of Systems Monitored <sup class="question-icon"><i
-                                            class="fa-solid fa-circle-question"></i></sup></label>
-                                <input type="number" placeholder="0" id="virtualEngNumOfSystem" min="0" max="10">
-                                <span class="notice-text">(If over 10 systems monitored, please <a
-                                        href="https://centralizedvision.com/contact-us/">call for pricing)</a></span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </div>
-
-
-    <!-- MSU CV Pricing Matrix -->
-    <div id="msu-section">
-        <section class="form-sec pt-0">
-            <div class="container">
-                <div class="cmn-hd">
-                    <h2>MSU CV Pricing Matrix</h2>
-                </div>
-                <div class="form-wrap">
-                    <div class="row form-row">
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Inspection Type</label>
-                                <div class="cmn-select">
-                                    <select id="lgdisp-boolean">
-                                        <option value="1" selected>Visual Verification</option>
-                                        <option value="0">Visual Verification w/ Live Inspections</option>
-                                    </select>
-                                </div>
-                            </div>
-                            <div class="form-col-box">
-                                <label>Device Type</label>
-                                <div class="cmn-select">
-                                    <select id="system-type-msu">
-                                        <option value="0" selected>MSU (Mobile Surveillance Unit)</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Number of Units</label>
-                                <div class="cmn-select">
-                                    <select id="number-of-units">
-                                        <option value="0" selected>1</option>
-                                        <option value="1">2</option>
-                                        <option value="2">3</option>
-                                        <option value="3">4</option>
-                                        <option value="4">5</option>
-                                        <option value="5">6</option>
-                                        <option value="6">7</option>
-                                        <option value="7">8</option>
-                                        <option value="8">9</option>
-                                        <option value="9">10</option>
-                                        <option value="10">11</option>
-                                        <option value="11">12</option>
-                                        <option value="12">13</option>
-                                        <option value="13">14</option>
-                                        <option value="14">15</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Term</label>
-                                <div class="cmn-select">
-                                    <select id="time-plan">
-                                        <option value="1">1 Year</option>
-                                        <option value="2" selected>6 Months</option>
-                                        <option value="3">Month-to-Month</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <!-- <div class="form-col-box">
-                                <label>Number of Camera’s you would like on A.I?</label>
-                                <div class="two-col">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <input type="number" id="number-of-ai-cameras" placeholder="0">
-                                        </div>
-                                        <div class="col-md-6">
-                                            <a href="pdf/AI-RTSP-SMTP-Variables-B.pdf" target="_blank" class="cmn-btn">Click here for specs</a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <span class="notice-text">In instances when the legacy system doesn't have A.I. or offers
-                                    basic non-analytic alerting, CV may add a cloud based A.I. solution to boost alerting
-                                    performance.</span>
-                                <span class="notice-text">(If more than 100 camera’s please contact supervisor for
-                                    pricing.)</span>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Holiday Monitoring – Choose # of days</label>
-                                <input type="number" id="number-of-holidays" placeholder="0">
-                                <span class="notice-text">Holiday Monitoring is for customers that don’t have 24-hour coverage on the day a holiday lands. The price being charged is to ensure that the customer (regardless of the number of hours per day they are currently paying for) has coverage for the entire 24 hours.</span>
-                            </div> -->
-
-                        </div>
-
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-center">
-                                <div class="form-col-center-inner">
-                                    <h3>Please Enter Number of Hours of Monitoring for each day:</h3>
-
-                                    <div class="col-for-form">
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Monday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="mon-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Tuesday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="tue-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Wednesday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="wed-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Thursday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="thu-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Friday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="fri-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Saturday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="sat-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Sunday</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <input type="number" class="input-day" id="sun-new" placeholder="12"
-                                                        min="0">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner total-col">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Total Hours</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div id="days-result-new" class="total-vl-div">84</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-for-form-inner average-col">
-                                            <div class="row col-for-form-row">
-                                                <div class="col-md-6">
-                                                    <label>Average Daily Hours</label>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div id="days-result-new" class="total-vl-div">12</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- <div class="form-col-center-inner">
-                                    <h3>With CV´s Cloud Based A.I. Solution you get:</h3>
-                                    <ul class="list-items">
-                                        <li><span>Accurate Alerts</span>Get accurate human or vehicle events by reducing
-                                            false
-                                            alerts from common outdoor sources like foliage, weather, and animals by 95%
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <div class="form-col-center-inner">
-                                    <h3>Holidays Available:</h3>
-                                    <ul class="list-item-count">
-                                        <li>Memorial Day</li>
-                                        <li>Black Friday</li>
-                                        <li>Independence Day</li>
-                                        <li>Christmas Eve</li>
-                                        <li>Labor Day</li>
-                                        <li>Christmas Day</li>
-                                        <li>Veterans Day</li>
-                                        <li>New Years Eve</li>
-                                        <li>Thanksgiving Day</li>
-                                        <li>New Year Day</li>
-                                    </ul>
-                                </div> -->
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 form-col">
-                            <div class="form-col-box">
-                                <label>Pricing Classification</label>
-                                <div class="cmn-select">
-                                    <div class="cmn-select">
-                                        <input type="text" id="number-of-units" placeholder="AVG DAily Hours 0-12">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Price per Hour</label>
-                                <div class="cmn-select">
-                                    <div class="cmn-select">
-                                        <input type="text" id="price-per-hour" placeholder="$0.75">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Monthly Wholesale Rate :</label>
-                                <div class="cmn-select">
-                                    <div class="cmn-select">
-                                        <input type="text" id="monthly-wholesale-rate" placeholder="$273.00">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Mark Up %</label>
-                                <div class="cmn-select">
-                                    <div class="cmn-select">
-                                        <input type="text" id="mark-up-percent" placeholder="">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="form-col-box">
-                                <label>Total Retail Price :</label>
-                                <div class="cmn-select">
-                                    <div class="cmn-select">
-                                        <input type="text" id="total-retail-price" placeholder="$273.00">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-
-    <!-- Pricing Quote Start -->
-    <section class="form-sec form-sec-bg-white">
+    <!-- break-banner -->
+    <section class="break-banner break-banner-blue">
         <div class="container">
-            <div class="cmn-hd">
-                <h2>Pricing Quote</h2>
+            <div class="rlv-wrap">
+                <div class="break-banner-content pg-spacing">
+                    <h4>Take a tour of our services.</h4>
+                    <p>Watch this interactive video to see how our services allow you to take a proactive approach to
+                        the safety and security of your facility.</p>
+                    <a href="https://vt.lightspeedvt.com/share/view.cfm?aOverride=1&cmpid=3493&token=D9B98845" target="_blank" class="pg-btn">Watch Tour</a>
+                </div>
+                <img src="assets/images/Tom-Vigilante2.png" title="cta-person-image" alt="cta-person-image" />
             </div>
-            <div class="form-wrap">
-                <div class="form-table">
-                    <h3>Virtual Guard</h3>
-                    <table>
-                        <tr>
-                            <th>Services</th>
-                            <th>Wholesale</th>
-                            <th>Retail</th>
-                        </tr>
-                        <tr>
-                            <td>Security Camera Monitoring</td>
-                            <td>
-                                <div id="monthly-cost-wh-new">$ 0.00</div>
-                            </td>
-                            <td>
-                                <div id="monthly-cost-rt-new">$ 0.00</div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>AI Camera Monitoring</td>
-                            <td>
-                                <div id="monthly-cost-ai-wh">$ 0.00</div>
-                            </td>
-                            <td>
-                                <div id="monthly-cost-ai-rt">$ 0.00</div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>Holiday Camera Monitoring</td>
-                            <td>
-                                <div id="monthly-cost-holiday-wh">$ 0.00</div>
-                            </td>
-                            <td>
-                                <div id="monthly-cost-holiday-rt">$ 0.00</div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><b>Total Monthly Price</b></td>
-                            <td>
-                                <div id="total-price-table-vlu">$ 0.00</div>
-                            </td>
-                            <td>
-                                <div id="total-price-table-vlu-rt">$ 0.00</div>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="form-table">
-                    <h3>Virtual Guard Access Control</h3>
-                    <table>
-                        <tr>
-                            <td>Access Control Monitoring</td>
-                            <td id="acc-con-wholesale">$ 0.00</td>
-                            <td id="acc-con-retail">$ 0.00</td>
-                        </tr>
-                        <tr>
-                            <td>Database Management</td>
-                            <td id="acc-con-db-manage-wholesale">$ 0.00</td>
-                            <td id="acc-con-db-manage-retail">$ 0.00</td>
-                        </tr>
-                        <tr>
-                            <td>Camera Monitoring w/Access Control & DB Management Combo <sup class="question-icon"><i
-                                        class="fa-solid fa-circle-question"></i></sup></td>
-                            <td><span id="acc-con-both-wholesale">$ (0.00)</span> <span id="discount-both"
-                                    style="color: red;"></span></td>
-                            <td id="acc-con-both-retail">$ (0.00)</td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="form-table">
-                    <h3>Virtual Greeter/Concierge</h3>
-                    <table>
-                        <tr>
-                            <td>Virtual Greeter/Concierge Pricing</td>
-                            <td id="vir-greet-wholesale">$ 0.00</td>
-                            <td id="vir-greet-retail">$ 0.00</td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="form-table">
-                    <h3>Virtual Engineering</h3>
-                    <table>
-                        <tr>
-                            <td><span id="vir-num-of-system">0</span> Systems Monitored</td>
-                            <td id="vir-eng-wholesale">$ 0.00</td>
-                            <td id="vir-eng-retail">$ 0.00</td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="form-table">
-                    <h3>Total Cost for All Services</h3>
-                    <table>
-                        <tr>
-                            <td>Total Monthly</td>
-                            <td id="total-mon-wholesale">$ 0.00</td>
-                            <td id="total-mon-retail">$ 0.00</td>
-                        </tr>
-                        <tr>
-                            <td>Total Annually</td>
-                            <td id="total-anu-wholesale">$ 0.00</td>
-                            <td id="total-anu-retail">$ 0.00</td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="form-table">
-                    <div class="two-col">
-                        <div class="row">
-                            <div class="col-md-5">
-                                <select id="time-plan">
-                                    <option value="1">Contract Term - 1 Year</option>
-                                    <option value="2">Contract Term - 6 Months</option>
-                                    <option value="3" selected>Contract Term - Month-to-Month</option>
-                                </select>
-                            </div>
-                            <div class="col-md-7 d-flex align-items-center">
-                                <label for="company-name" class="form-label mb-0 me-2">Proposal For:</label>
-                                <input type="text" placeholder="Company Name" id="company-name" required>
-                            </div>
+        </div>
+    </section>
+
+    <!-- industry -->
+    <section class="industry pg-spacing ovr-hidden">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Industries Served</h2>
+                <p>We service, but are not limited to, the following industries:</p>
+            </div>
+            <div class="row gy-4 justify-content-center gx-5">
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <a href="auto-dealerships.html" class="industry-card">
+                        <div class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Auto-1.jpg" title="industry-image"
+                                alt="industry-image" />
                         </div>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="cannabis.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Cannabis-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
                     </div>
                 </div>
-                <div class="form-table">
-                    <select id="markup">
-                        <option value="0" selected>Mark-Up - 0%</option>
-                        <option value="10">10%</option>
-                        <option value="20">20%</option>
-                        <option value="30">30%</option>
-                        <option value="40">40%</option>
-                        <option value="50">50%</option>
-                    </select>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="commercial-office.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-CommercialOffice-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
                 </div>
-
-                <div class="form-table-info">
-                    <h3>One Time Setup Fee charged at rate of $110hr</h3>
-                    <p class="pt-2"><b>(Typical time required per Virtual Service is 2-3 hours)</b></p>
-                    <p>Note: We realize that not every opportunity fits perfectly within the pricing matrix as we have a
-                        very customizable approach. Please <a href="https://centralizedvision.com/contact-us/">contact
-                            us</a> with any questions, ideas or challenges that may arise from your discovery with
-                        client. Also note that we do offer price breaks for opportunities that consist of multiple
-                        facilities. Those price breaks can be established ahead of time but will not be reflected on
-                        billing until each facility is onboarded.</p>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="construction.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Construction-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
                 </div>
-
-                <div style="text-align: right; margin-top: 20px;">
-                    <button id="everonPrintButton" onclick="openPrintScreen()"
-                        style="padding: 8px 15px; margin-right: 10px; background: #262f5b; color: white; border: none; border-radius: 4px; cursor: pointer;">
-                        Print
-                    </button>
-                    <button id="everonPdfBtn" onclick="downloadPdf()"
-                        style="padding: 8px 15px; background: #841723; color: white; border: none; border-radius: 4px; cursor: pointer;">
-                        Download PDF
-                    </button>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="education-k-12.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Education-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="healthcare.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Healthcare-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="industrial.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Industrial-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="residential.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Residential-1.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="industry-card">
+                        <a href="retail.html" class="industry-card-img">
+                            <img src="assets/images/ImageBlock-Retail-2.jpg" title="industry-image"
+                                alt="industry-image" />
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- Pricing Quote End -->
 
+    <!-- break-banner -->
+    <section class="break-banner engineer">
+        <div class="container">
+            <div class="rlv-wrap">
+                <div class="break-banner-content pg-spacing">
+                    <h4>Tap into our Smart Partner Network!</h4>
+                    <p>Watch this interactive video to see how our services allow you to take a proactive approach to
+                        the safety and security of your facility.</p>
+                    <a href="smart-partner.html" class="pg-btn">Watch Tour</a>
+                </div>
+                <img src="assets/images/2-shutterstock_339026843-Photoroom.png" title="cta-person-image"
+                    alt="cta-person-image">
+            </div>
+        </div>
+    </section>
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- video -->
+    <section class="video pg-spacing">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Our Services in Action</h2>
+                <p>With every environment comes new challenges and opportunities to make a difference. Our videos give
+                    you a glimpse into the incredible impact that live, remote security monitoring can have on your
+                    facility.</p>
+            </div>
+            <div class="row justify-content-center gy-3">
+                <div class="col-md-4 col-sm-12 col-12">
+                    <div class="video-card">
+                        <div class="video-card-content-home">
+                            <iframe src="https://www.youtube.com/embed/oakekurnOgo?si=wRKgiBnlxvzhjxLp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12 col-12">
+                    <div class="video-card">
+                        <div class="video-card-content-home">
+                            <iframe src="https://player.vimeo.com/video/1099479315#t=0.964" 
+                                    frameborder="0" 
+                                    allow="fullscreen; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12 col-12">
+                    <div class="video-card">
+                        <div class="video-card-content-home">
+                            <iframe src="https://www.youtube.com/embed/Ag56kRr1lK4?si=fSEeD5F-RM73gFEf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- contact-cta -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="contact-cta-box">
+                        <a href="mailto:%20info@centralizedvision.com">
+                            <img src="assets/images/icon/receive-mail(1).png" title="contact-cta-icon"
+                                alt="contact-cta-icon" />
+                            <h6>Email Us</h6>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="contact-cta-box">
+                        <a href="contact.html">
+                            <img src="assets/images/icon/support(1).png" title="contact-cta-icon"
+                                alt="contact-cta-icon" />
+                            <h6>Contact Us</h6>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="contact-cta-box">
+                        <a href="tel:855-888-8094">
+                            <img src="assets/images/icon/telephone-call(1).png" title="contact-cta-icon"
+                                alt="contact-cta-icon" />
+                            <h6>Call Us</h6>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- connect -->
+    <section class="connect pg-spacing">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div class="connect-img">
+                        <img src="assets/images/businesswoman-call-center-office.jpg" title="connect-image"
+                            alt="connect-image" />
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div class="connect-content">
+                        <h4>It's time to make sure your business is secure</h4>
+                        <a href="contact.html" class="pg-btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- footer -->
+     <footer class="main-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="footer-content">
+                            <h3>Services</h3>
+                            <ul class="footer-links">
+                                <li><a href="virtual-guard.html">Virtual Guard</a></li> 
+                                <li><a href="virtual-greeter.html">Virtual Greeter/Concierge</a></li> 
+                                <li><a href="virtual-enginner.html">Virtual Engineer</a></li> 
+                                <li><a href="card-access-with-database-management.html">Card Access with Database Management</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="footer-content">
+                            <h3>More Information</h3>
+                            <ul class="footer-links">
+                                <li><a href="contact.html">Contact Us</a></li> 
+                                <li><a href="history.html">History</a></li> 
+                                <li><a href="leadership-teams.html">Leadership Team</a></li> 
+                                <li><a href="smart-partner.html">Smart Partner</a></li>
+                                <li><a href="training-certification.html">Training and Certification</a></li>  
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="footer-content">
+                            <h3>Industries Served</h3>
+                            <ul class="footer-links">
+                                <li><a href="auto-dealerships.html">Auto Dealerships</a></li> 
+                                <li><a href="cannabis.html">Cannabis</a></li> 
+                                <li><a href="construction.html">Construction</a></li> 
+                                <li><a href="education-k-12.html">Education K-12</a></li> 
+                                <li><a href="healthcare.html">Healthcare</a></li> 
+                                <li><a href="industrial.html">Industrial</a></li> 
+                                <li><a href="residential.html">Residential</a></li> 
+                                <li><a href="retail.html">Retail</a></li>
+                                <li><a href="commercial-office.html">Commercial Office</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="container">
+                    <div class="copyright-part">
+                        <p>Copyright ©2025 <a href="https://centralizedvision.com/">Centralized Vision</a></p>
+                        <div class="copyright-icons">
+                            <a href="https://www.facebook.com/centralizedvision" target="_blank">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://x.com/CentVision" target="_blank">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/company/centralized-vision/" target="_blank">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="https://www.youtube.com/channel/UC-EAl__gvHYrVonP9nm5msA" target="_blank">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>  
+                </div>
+            </div>
+        </footer>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script type="module" src="js/cv-partner-pricing_2025-07-15_18_57.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script type="module" src="js/cv-partner-print_2025-07-15_18_57.js"></script>
-    <script type="module" src="js/markup-calculator.js"></script>
-
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-
-            const systemType = document.getElementById("system-type");
-            const nonMsuSections = document.getElementById("non-msu-sections");
-            const msuSection = document.getElementById("msu-section");
-
-            function toggleSections() {
-
-                // 1 = CCTV Networked System
-                // 0 = MSU (Mobile Surveillance Unit)
-
-                if (systemType.value === "0") {
-                    // MSU selected
-                    msuSection.style.display = "block";
-                    nonMsuSections.style.display = "none";
-                } else {
-                    // CCTV selected
-                    msuSection.style.display = "none";
-                    nonMsuSections.style.display = "block";
-                }
-            }
-
-            toggleSections();
-
-            systemType.addEventListener("change", toggleSections);
-        });
-    </script>
-
-
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-
-            const wholesaleInput = document.querySelector("input[value='$273.00'], input[value='273.00']");
-            const markupInput = document.querySelectorAll("input")[12];
-            const retailInput = document.querySelectorAll("input")[13];
-
-            function cleanNumber(value) {
-                return parseFloat(value.replace(/[^0-9.]/g, "")) || 0;
-            }
-
-            function formatCurrency(value) {
-                return "$" + value.toFixed(2);
-            }
-
-            function calculateRetail() {
-
-                let wholesale = cleanNumber(wholesaleInput.value);
-                let markup = parseFloat(markupInput.value) || 0;
-
-                let retail = wholesale + (wholesale * markup / 100);
-
-                retailInput.value = formatCurrency(retail);
-            }
-
-            markupInput.addEventListener("input", calculateRetail);
-
-        });
-    </script>
-
-
-
+    <script src="assets/js/main.js"></script>
 </body>
 
 </html>
